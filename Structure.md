@@ -1,12 +1,12 @@
 
-- About TYPO3
+- Über TYPO3
 
- - Documentation
+ - Dokumentation
  - Referenzen
- - Contact
+ - Kontakt
 
 
-- TUGA
+- Über uns
  - Wer steckt dahinter
  - FAQ
 
